@@ -1,0 +1,48 @@
+.mainGroup > * {
+   margin: 0.5vh;
+   font-family: "Montserrat";
+}
+   
+
+
+.titleBanner__video {
+   display: flex;
+   width: 100%;
+   position: relative;
+}
+
+.mainGroup{
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-items: center;
+   position: absolute;
+   top: 50%;
+   left: 50%;
+   transform: translate(-50%, -100%);
+
+.mainGroup__subtitle,
+.mainGroup__description{
+   font-weight: 600;
+   font-size: large;
+
+.mainGroup__description--highlight{
+   display: block;
+   text-align: center;  
+}   
+}
+
+.mainGroup__title{
+   font-size: xx-large;
+}
+
+.mainGroup__link{
+   border: 1px solid black;
+   background-color: rgba(0, 0, 0, 0.367);
+   color: white;
+   font-size: large;
+   border-radius: 0.5rem;
+   padding: 1rem;
+   
+}
+}
